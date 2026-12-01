@@ -2,22 +2,7 @@
    WOLAITA SODO DIRECTORY — STYLE SHEET
    ========================================================================== */
 
-/* --- 1. Root Variables & Theme Colors --- */
-:root {
-  color-scheme: light;
-  --primary-color: #1c1a17;
-  --secondary-color: #d3a75c;
-  --text-dark: #302b24;
-  --text-light: #ffffff;
-  --bg-light: #f7f3eb;
-  --bg-card: #ffffff;
-  --border-color: #e6dece;
-  --shadow-soft: 0 12px 32px rgba(51, 38, 19, 0.08);
-  --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --transition-speed: 0.3s;
-}
-
-/* --- 2. Global Resets & Base Typography --- */
+/* --- 1. Global Resets & Base Typography --- */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -27,10 +12,10 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
-  font-family: var(--font-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.6;
-  color: var(--text-dark);
-  background-color: var(--bg-light);
+  color: #34423a;
+  background-color: #f4f7f3;
 }
 
 body {
@@ -40,7 +25,7 @@ body {
 h1, h2, h3 {
   font-weight: 700;
   line-height: 1.2;
-  color: var(--primary-color);
+  color: #173c35;
   margin-bottom: 1rem;
 }
 
@@ -71,9 +56,9 @@ nav {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background-color: rgba(28, 26, 23, 0.97);
-  border-bottom: 1px solid #423a2e;
-  box-shadow: 0 4px 18px rgba(28, 22, 14, 0.18);
+  background-color: rgba(17, 45, 38, 0.97);
+  border-bottom: 1px solid #34564b;
+  box-shadow: 0 4px 18px rgba(13, 35, 29, 0.2);
   padding: 0.7rem clamp(1rem, 4vw, 2.5rem);
 }
 
@@ -88,36 +73,40 @@ nav ul {
 }
 
 nav a {
-  color: var(--text-light);
+  color: #ffffff;
   text-decoration: none;
   font-weight: 600;
   font-size: 0.88rem;
   padding: 0.55rem 0.8rem;
   border-radius: 999px;
-  transition: color var(--transition-speed), background-color var(--transition-speed);
+  transition: color 0.3s, background-color 0.3s;
 }
 
 nav a:hover,
 nav a:focus {
-  color: var(--primary-color);
-  background-color: var(--secondary-color);
+  color: #173c35;
+  background-color: #e4b85e;
+  text-decoration: underline;
+  text-decoration-color: #173c35;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
 }
 
 a:focus-visible {
-  outline: 3px solid var(--secondary-color);
+  outline: 3px solid #e4b85e;
   outline-offset: 3px;
 }
 
 /* --- 5. Hero Header Layout --- */
 header {
-  background: linear-gradient(135deg, #171512, #342b20);
-  color: var(--text-light);
+  background: linear-gradient(135deg, #102a24, #285649);
+  color: #ffffff;
   text-align: center;
   padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 5vw, 3rem);
 }
 
 header h1 {
-  color: var(--text-light);
+  color: #ffffff;
   font-size: clamp(2.2rem, 6vw, 4.5rem);
   letter-spacing: -0.045em;
   margin: 2rem 0 1rem 0;
@@ -126,7 +115,7 @@ header h1 {
 header .site-owner {
   max-width: none;
   margin: 0 auto 0.75rem;
-  color: var(--secondary-color);
+  color: #f0c46d;
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -134,7 +123,7 @@ header .site-owner {
 }
 
 header p {
-  color: #eee5d7;
+  color: #e4eee8;
   font-size: clamp(1rem, 2vw, 1.25rem);
   margin: 0 auto 2.5rem auto;
 }
@@ -155,27 +144,27 @@ header img {
 }
 
 header .hero-image figcaption {
-  color: #ded4c5;
+  color: #d0ddd5;
   font-size: 0.85rem;
 }
 
 header .hero-image figcaption a {
-  color: var(--text-light);
+  color: #ffffff;
 }
 
 header > a {
   display: inline-block;
-  background-color: var(--secondary-color);
-  color: var(--text-dark);
+  background-color: #e4b85e;
+  color: #173c35;
   text-decoration: none;
   font-weight: 700;
   padding: 0.9rem 1.6rem;
   border-radius: 999px;
-  transition: transform var(--transition-speed), background-color var(--transition-speed);
+  transition: transform 0.3s, background-color 0.3s;
 }
 
 header > a:hover {
-  background-color: #e3bd7d;
+  background-color: #f0ca78;
   transform: translateY(-2px);
 }
 
@@ -188,17 +177,17 @@ main {
 }
 
 section {
-  background-color: var(--bg-card);
+  background-color: #fffdf8;
   padding: clamp(1.5rem, 4vw, 3.5rem);
   margin-bottom: clamp(1.5rem, 4vw, 3rem);
   border-radius: 16px;
-  border: 1px solid var(--border-color);
-  box-shadow: var(--shadow-soft);
+  border: 1px solid #e1e8de;
+  box-shadow: 0 12px 32px rgba(23, 60, 53, 0.1);
 }
 
 section h2 {
   font-size: clamp(1.6rem, 3vw, 2.2rem);
-  border-bottom: 3px solid var(--secondary-color);
+  border-bottom: 3px solid #e4b85e;
   display: inline-block;
   padding-bottom: 0.35rem;
   margin-bottom: 1.5rem;
@@ -206,9 +195,9 @@ section h2 {
 
 .history-article {
   padding: clamp(1.25rem, 3vw, 2rem);
-  border-inline-start: 4px solid var(--secondary-color);
+  border-inline-start: 4px solid #e4b85e;
   border-radius: 0 12px 12px 0;
-  background-color: var(--bg-light);
+  background-color: #f0f5ef;
 }
 
 .history-article p:last-child {
@@ -216,9 +205,9 @@ section h2 {
 }
 
 .source-note a {
-  color: var(--primary-color);
+  color: #173c35;
   font-weight: 650;
-  text-decoration-color: var(--secondary-color);
+  text-decoration-color: #c99a3b;
   text-underline-offset: 0.2em;
 }
 
@@ -233,7 +222,7 @@ section h2 {
 .history-timeline li {
   position: relative;
   padding: 0 0 1.5rem 1.5rem;
-  border-inline-start: 2px solid var(--border-color);
+  border-inline-start: 2px solid #d9e3da;
 }
 
 .history-timeline li:last-child {
@@ -247,14 +236,14 @@ section h2 {
   left: -0.42rem;
   width: 0.7rem;
   height: 0.7rem;
-  border: 2px solid var(--bg-light);
+  border: 2px solid #f0f5ef;
   border-radius: 50%;
-  background-color: var(--secondary-color);
+  background-color: #e4b85e;
   content: "";
 }
 
 .history-timeline time {
-  color: var(--primary-color);
+  color: #173c35;
   font-weight: 750;
 }
 
@@ -271,10 +260,10 @@ section ul {
 }
 
 section ul li {
-  background-color: var(--bg-light);
+  background-color: #f4f7f3;
   padding: 1.25rem;
   border-radius: 10px;
-  border-left: 4px solid var(--primary-color);
+  border-left: 4px solid #285649;
 }
 
 section ul li p {
@@ -284,18 +273,18 @@ section ul li p {
 
 section ul li strong {
   display: block;
-  color: var(--primary-color);
+  color: #173c35;
   margin-bottom: 0.25rem;
   font-size: 1.05rem;
 }
-/* --- 7. Interactive Feedback Form & Footer --- */
+/* --- 7. Footer --- */
 footer {
   margin-top: 2rem;
   padding: clamp(2.5rem, 6vw, 5rem) max(1rem, calc((100% - 1200px) / 2));
   background:
-    radial-gradient(ellipse at 85% 0%, rgba(211, 167, 92, 0.14), transparent 38%),
-    #1c1a17;
-  color: #eee8dd;
+    radial-gradient(ellipse at 85% 0%, rgba(228, 184, 94, 0.18), transparent 38%),
+    #102a24;
+  color: #e4eee8;
 }
 
 .footer-inner {
@@ -307,19 +296,19 @@ footer {
 }
 
 .footer-intro h2 {
-  color: var(--text-light);
+  color: #ffffff;
   font-size: clamp(1.8rem, 4vw, 2.7rem);
   margin-bottom: 1rem;
 }
 
 .footer-intro > p:last-child {
   max-width: 42ch;
-  color: #cfc6b8;
+  color: #c7d7ce;
 }
 
 .footer-kicker {
   margin-bottom: 0.75rem;
-  color: var(--secondary-color);
+  color: #f0c46d;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -327,7 +316,7 @@ footer {
 
 .footer-column h3 {
   margin-bottom: 1rem;
-  color: var(--text-light);
+  color: #ffffff;
   font-size: 1rem;
 }
 
@@ -339,21 +328,25 @@ footer {
 
 .footer-column address {
   margin-bottom: 1rem;
-  color: #cfc6b8;
+  color: #c7d7ce;
   font-style: normal;
 }
 
 .footer-column a,
 .footer-bottom a {
-  color: #e9c987;
+  color: #f0c46d;
   text-decoration: none;
   text-underline-offset: 0.2em;
 }
 
 .footer-column a:hover,
+.footer-column a:focus-visible,
+.footer-bottom a:focus-visible,
 .footer-bottom a:hover {
-  color: var(--text-light);
+  color: #ffffff;
   text-decoration: underline;
+  text-decoration-color: #f0c46d;
+  text-decoration-thickness: 2px;
 }
 
 .footer-bottom {
@@ -363,69 +356,13 @@ footer {
   max-width: 1200px;
   margin: 3rem auto 0;
   padding-top: 1.25rem;
-  border-top: 1px solid #494134;
-  color: #bdb4a6;
+  border-top: 1px solid #39564b;
+  color: #b8c9bf;
   font-size: 0.88rem;
 }
 
 .footer-bottom p {
   margin: 0;
-}
-
-form {
-  max-width: 550px;
-  margin: 0 auto 3rem auto;
-  background-color: #242424;
-  padding: 2.5rem;
-  border-radius: 8px;
-  border: 1px solid #333333;
-}
-
-form label {
-  display: block;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-  color: var(--text-light);
-  font-size: 0.9rem;
-}
-
-form input, 
-form textarea {
-  width: 100%;
-  padding: 0.75rem;
-  margin-bottom: 1.5rem;
-  background-color: #1a1a1a;
-  border: 1px solid #444444;
-  border-radius: 4px;
-  color: var(--text-light);
-  font-family: var(--font-main);
-  font-size: 1rem;
-  transition: border-color var(--transition-speed);
-}
-
-form input:focus, 
-form textarea:focus {
-  outline: none;
-  border-color: var(--secondary-color);
-}
-
-form button {
-  width: 100%;
-  background-color: var(--primary-color);
-  color: var(--text-light);
-  border: none;
-  padding: 1rem;
-  font-size: 1rem;
-  font-weight: 700;
-  border-radius: 4px;
-  cursor: pointer;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  transition: background-color var(--transition-speed);
-}
-
-form button:hover {
-  background-color: #333333;
 }
 
 /* --- Photo gallery --- */
@@ -438,15 +375,15 @@ form button:hover {
 
 .image-card {
   overflow: hidden;
-  background-color: var(--bg-light);
-  border: 1px solid var(--border-color);
+  background-color: #f4f7f3;
+  border: 1px solid #e1e8de;
   border-radius: 12px;
-  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .image-card:hover {
   transform: translateY(-4px);
-  box-shadow: var(--shadow-soft);
+  box-shadow: 0 12px 32px rgba(23, 60, 53, 0.1);
 }
 
 .image-card img {
@@ -459,6 +396,13 @@ form button:hover {
   box-shadow: none;
 }
 
+.image-card .place-illustration {
+  display: block;
+  width: 100%;
+  height: 240px;
+  background-color: #f0f5ef;
+}
+
 .image-card--portrait img {
   object-position: center 25%;
 }
@@ -469,12 +413,31 @@ form button:hover {
 }
 
 .image-card figcaption a {
-  color: var(--primary-color);
-  text-decoration-color: var(--secondary-color);
+  color: #173c35;
+  text-decoration-color: #c99a3b;
   text-underline-offset: 0.18em;
 }
 
 /* --- 8. Responsive Design Adjustments --- */
+@media (max-width: 900px) {
+  main {
+    width: calc(100% - 2rem);
+  }
+
+  section {
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+  }
+
+  .footer-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.5rem, 4vw, 2.5rem);
+  }
+
+  .footer-intro {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (max-width: 700px) {
   nav {
     padding: 0.55rem 0.75rem;
@@ -496,28 +459,24 @@ form button:hover {
   .photo-grid {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
   }
-
-  .footer-inner {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .footer-intro {
-    grid-column: 1 / -1;
-  }
 }
 
 @media (max-width: 420px) {
   nav ul {
-    justify-content: flex-start;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem;
   }
 
   nav li {
-    flex: 1 1 auto;
+    min-width: 0;
   }
 
   nav a {
     display: block;
     text-align: center;
+    font-size: 0.75rem;
+    padding: 0.45rem 0.35rem;
   }
 
   .footer-inner {
